@@ -1,0 +1,46 @@
+/* Scoreboard styling - dark themed panel like a real cricket scoreboard */
+.scoreboard {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  border: 2px solid #e94560;
+  border-radius: 12px;
+  padding: 15px 20px;
+  color: #ffffff;
+  min-width: 220px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.scoreboard-title {
+  text-align: center;
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  letter-spacing: 3px;
+  color: #e94560;
+  border-bottom: 1px solid #e94560;
+  padding-bottom: 8px;
+}
+
+.scoreboard-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.scoreboard-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+}
+
+.scoreboard-label {
+  font-size: 13px;
+  color: #a0a0b0;
+  font-weight: 500;
+}
+
+.scoreboard-value {
+  font-size: 16px;
+  font-weight: 700;
+  color: #00ff88;
+  font-family: "Courier New", monospace;
+}
