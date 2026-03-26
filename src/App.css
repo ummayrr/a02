@@ -1,0 +1,101 @@
+/* ===== Global App Styles ===== */
+
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Source Sans 3", "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(180deg, #e8edf1 0%, #dce5eb 100%);
+  color: #1f2a33;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 15px;
+  min-height: 100vh;
+}
+
+/* Header */
+.app-header {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.app-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #1e3a4a;
+  letter-spacing: 0.5px;
+}
+
+/* Controls row below the field */
+.controls-row {
+  display: flex;
+  gap: 15px;
+  align-items: stretch;
+  margin-top: 12px;
+}
+
+.controls-row > *:nth-child(1) {
+  flex: 0 0 240px;
+}
+
+.controls-row > *:nth-child(2) {
+  flex: 1;
+}
+
+.controls-row > *:nth-child(3) {
+  flex: 0 0 100px;
+}
+
+/* Ball counter */
+.ball-counter {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  padding: 12px;
+  background: #ffffff;
+  border: 1px solid #c8d2da;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(19, 44, 63, 0.08);
+}
+
+.ball-counter-label {
+  font-size: 11px;
+  color: #607282;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.ball-counter-value {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1f6e4b;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .controls-row {
+    flex-direction: column;
+  }
+
+  .controls-row > * {
+    flex: 1 !important;
+  }
+
+  .game-field {
+    height: 350px;
+  }
+}
