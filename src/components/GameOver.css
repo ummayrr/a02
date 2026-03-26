@@ -1,0 +1,118 @@
+/* Game Over overlay styling */
+.game-over-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  animation: fade-in-overlay 0.5s ease-out;
+}
+
+@keyframes fade-in-overlay {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.game-over-card {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  border: 3px solid #e94560;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  max-width: 450px;
+  width: 90%;
+  box-shadow: 0 0 50px rgba(233, 69, 96, 0.3);
+  animation: scale-in 0.5s ease-out;
+}
+
+@keyframes scale-in {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.game-over-title {
+  font-size: 28px;
+  color: #e94560;
+  margin: 0 0 10px 0;
+  letter-spacing: 2px;
+}
+
+.game-over-reason {
+  color: #a0a0b0;
+  font-size: 16px;
+  margin: 0 0 25px 0;
+}
+
+/* Final stats grid */
+.final-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.final-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.final-stat-value {
+  font-size: 28px;
+  font-weight: 800;
+  color: #00ff88;
+  font-family: "Courier New", monospace;
+}
+
+.final-stat-label {
+  font-size: 12px;
+  color: #a0a0b0;
+  margin-top: 5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.performance-message {
+  color: #f0f0f0;
+  font-size: 16px;
+  margin: 0 0 25px 0;
+}
+
+/* Restart button */
+.restart-btn {
+  padding: 14px 40px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, #e94560, #c73e54);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+}
+
+.restart-btn:hover {
+  background: linear-gradient(135deg, #ff5a7a, #e94560);
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(233, 69, 96, 0.5);
+}
