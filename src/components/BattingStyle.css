@@ -1,0 +1,78 @@
+/* Batting style selector styling */
+.batting-style {
+  text-align: center;
+  padding: 15px;
+  background: #ffffff;
+  border: 1px solid #c8d2da;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(19, 44, 63, 0.08);
+}
+
+.batting-style-title {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  letter-spacing: 0.7px;
+  color: #1f2a33;
+  border-bottom: 1px solid #dde4ea;
+  padding-bottom: 8px;
+}
+
+.batting-style-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.style-btn {
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #fff;
+  min-width: 140px;
+}
+
+.style-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Aggressive button - red theme */
+.aggressive-btn {
+  background: #b84e3f;
+  border-color: #a14032;
+}
+
+.aggressive-btn:hover:not(:disabled) {
+  background: #a7483a;
+}
+
+.aggressive-btn.active {
+  background: #933b2f;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35);
+}
+
+/* Defensive button - blue theme */
+.defensive-btn {
+  background: #3d6f91;
+  border-color: #345f7c;
+}
+
+.defensive-btn:hover:not(:disabled) {
+  background: #376584;
+}
+
+.defensive-btn.active {
+  background: #305775;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35);
+}
+
+.style-description {
+  margin: 12px 0 0 0;
+  font-size: 12px;
+  color: #607282;
+  font-style: italic;
+}
